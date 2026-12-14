@@ -2,453 +2,352 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>FUCK_YOU — Watch Without Limits</title>
+    <title>FUCK_TUBE | Official Download</title>
 
-<meta name="description" content="FUCK_YOU is an Android video streaming app. Watch videos with fewer interruptions and download videos.">
+    <meta name="description" content="Download FUCK_TUBE for Android. Get the latest APK version 1.0.0.">
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-:root {
-    --bg: #08080d;
-    --card: #12121b;
-    --purple: #8b5cf6;
-    --pink: #ec4899;
-    --text: #ffffff;
-    --muted: #9999aa;
-}
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #080808;
+            color: #fff;
+            min-height: 100vh;
+        }
 
-body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: Inter, Arial, sans-serif;
-    overflow-x: hidden;
-}
+        header {
+            height: 85px;
+            padding: 0 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #202020;
+        }
 
-header {
-    height: 85px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0 8%;
-    border-bottom: 1px solid #ffffff12;
-}
+        .logo {
+            font-size: 25px;
+            font-weight: 900;
+            letter-spacing: 2px;
+        }
 
-.logo {
-    font-size: 23px;
-    font-weight: 900;
-    letter-spacing: -1px;
-}
+        .logo span {
+            color: #ff3030;
+        }
 
-.logo span {
-    color: var(--pink);
-}
+        .header-version {
+            font-size: 12px;
+            color: #888;
+            border: 1px solid #333;
+            padding: 8px 14px;
+            border-radius: 20px;
+        }
 
-nav {
-    display: flex;
-    gap: 30px;
-}
+        .hero {
+            min-height: 78vh;
+            padding: 70px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
 
-nav a {
-    color: #aaa;
-    text-decoration: none;
-    font-size: 14px;
-}
+        .app-icon {
+            width: 115px;
+            height: 115px;
+            border-radius: 28px;
+            background: linear-gradient(145deg, #ff3939, #850000);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 55px;
+            font-weight: bold;
+            margin-bottom: 35px;
+            box-shadow: 0 0 50px #ff303033;
+        }
 
-nav a:hover {
-    color: white;
-}
+        h1 {
+            font-size: clamp(38px, 8vw, 75px);
+            font-weight: 900;
+            letter-spacing: -2px;
+            margin-bottom: 18px;
+        }
 
-.hero {
-    min-height: 680px;
-    padding: 110px 8% 80px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 50px;
-    background:
-    radial-gradient(ellipse at 75% 45%, #7028b333, transparent 45%),
-    radial-gradient(ellipse at 15% 20%, #ec489922, transparent 40%);
-}
+        h1 span {
+            color: #ff3030;
+        }
 
-.hero-content {
-    max-width: 620px;
-}
+        .description {
+            max-width: 550px;
+            color: #999;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 35px;
+        }
 
-.tag {
-    display: inline-block;
-    padding: 9px 16px;
-    border: 1px solid #a855f744;
-    border-radius: 30px;
-    color: #d8b4fe;
-    font-size: 12px;
-    margin-bottom: 28px;
-    background: #a855f711;
-}
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 18px 45px;
+            background: #ff3030;
+            color: white;
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: bold;
+            border-radius: 12px;
+            transition: 0.3s;
+            box-shadow: 0 8px 35px #ff303033;
+        }
 
-h1 {
-    font-size: clamp(48px, 7vw, 85px);
-    font-weight: 950;
-    line-height: 1;
-    letter-spacing: -5px;
-}
+        .download-btn:hover {
+            background: #e00000;
+            transform: translateY(-4px);
+            box-shadow: 0 12px 40px #ff303055;
+        }
 
-h1 span {
-    background: linear-gradient(90deg, #a78bfa, #ec4899);
-    -webkit-background-clip: text;
-    color: transparent;
-}
+        .download-note {
+            margin-top: 15px;
+            font-size: 12px;
+            color: #666;
+        }
 
-.hero p {
-    color: var(--muted);
-    line-height: 1.8;
-    font-size: 16px;
-    max-width: 490px;
-    margin: 25px 0 35px;
-}
+        .details {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 55px;
+            margin-top: 45px;
+        }
 
-.buttons {
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
-}
+        .detail strong {
+            display: block;
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
 
-.btn {
-    padding: 16px 27px;
-    border-radius: 12px;
-    text-decoration: none;
-    font-weight: 750;
-    font-size: 14px;
-    transition: .25s;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-}
+        .detail p {
+            font-size: 12px;
+            color: #777;
+        }
 
-.primary {
-    color: white;
-    background: linear-gradient(110deg, #8b5cf6, #ec4899);
-    box-shadow: 0 8px 35px #a855f733;
-}
+        .features {
+            padding: 65px 8%;
+            border-top: 1px solid #202020;
+            text-align: center;
+        }
 
-.primary:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 40px #a855f755;
-}
+        .features h2 {
+            font-size: 30px;
+            margin-bottom: 40px;
+        }
 
-.secondary {
-    border: 1px solid #ffffff25;
-    color: white;
-}
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 22px;
+        }
 
-.secondary:hover {
-    background: #ffffff12;
-}
+        .feature {
+            padding: 30px 22px;
+            background: #121212;
+            border: 1px solid #252525;
+            border-radius: 16px;
+            transition: 0.3s;
+        }
 
-.preview {
-    width: 330px;
-    height: 390px;
-    flex-shrink: 0;
-    border-radius: 35px;
-    border: 1px solid #ffffff20;
-    background: linear-gradient(145deg, #211631, #101018);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 30px 100px #0008;
-    transform: rotate(3deg);
-}
+        .feature:hover {
+            border-color: #ff3030;
+            transform: translateY(-5px);
+        }
 
-.infinity {
-    font-size: 140px;
-    background: linear-gradient(135deg, #c084fc, #ec4899);
-    -webkit-background-clip: text;
-    color: transparent;
-}
+        .feature .symbol {
+            font-size: 30px;
+            margin-bottom: 18px;
+        }
 
-.preview small {
-    position: absolute;
-    bottom: 35px;
-    font-weight: bold;
-    letter-spacing: 4px;
-}
+        .feature h3 {
+            font-size: 18px;
+            margin-bottom: 12px;
+        }
 
-section {
-    padding: 90px 8%;
-}
+        .feature p {
+            color: #888;
+            font-size: 14px;
+            line-height: 1.7;
+        }
 
-.section-title {
-    text-align: center;
-    margin-bottom: 55px;
-}
+        .install {
+            text-align: center;
+            padding: 55px 20px;
+            border-top: 1px solid #202020;
+        }
 
-.section-title h2 {
-    font-size: 38px;
-    letter-spacing: -1.5px;
-}
+        .install h2 {
+            font-size: 27px;
+            margin-bottom: 15px;
+        }
 
-.section-title p {
-    color: var(--muted);
-    margin-top: 13px;
-}
+        .install p {
+            color: #888;
+            line-height: 1.8;
+            font-size: 14px;
+        }
 
-.features {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-}
+        footer {
+            padding: 28px 20px;
+            text-align: center;
+            color: #666;
+            font-size: 13px;
+            border-top: 1px solid #202020;
+        }
 
-.feature {
-    padding: 32px;
-    border-radius: 20px;
-    background: var(--card);
-    border: 1px solid #ffffff0d;
-    transition: .3s;
-}
+        footer span {
+            color: #ff3030;
+        }
 
-.feature:hover {
-    transform: translateY(-7px);
-    border-color: #a855f755;
-}
+        @media(max-width: 600px) {
+            header {
+                padding: 0 6%;
+                height: 72px;
+            }
 
-.feature .icon {
-    font-size: 35px;
-    margin-bottom: 22px;
-}
+            .logo {
+                font-size: 21px;
+            }
 
-.feature h3 {
-    font-size: 20px;
-    margin-bottom: 13px;
-}
+            .hero {
+                min-height: 75vh;
+            }
 
-.feature p {
-    color: var(--muted);
-    line-height: 1.7;
-    font-size: 14px;
-}
+            .details {
+                gap: 30px;
+            }
 
-.download-section {
-    text-align: center;
-    background:
-    radial-gradient(ellipse at center, #8b5cf622, transparent 65%);
-}
-
-.download-box {
-    max-width: 700px;
-    margin: auto;
-    padding: 55px 30px;
-    border-radius: 28px;
-    background: #12121c;
-    border: 1px solid #ffffff15;
-}
-
-.download-box h2 {
-    font-size: 38px;
-    margin-bottom: 15px;
-}
-
-.download-box p {
-    color: var(--muted);
-    line-height: 1.8;
-    margin-bottom: 28px;
-}
-
-.version {
-    color: #aaa;
-    font-size: 12px;
-    margin-top: 20px;
-}
-
-footer {
-    padding: 35px 8%;
-    text-align: center;
-    border-top: 1px solid #ffffff12;
-    color: #777;
-    font-size: 13px;
-    line-height: 2;
-}
-
-footer strong {
-    color: white;
-}
-
-@media(max-width: 850px) {
-    .hero {
-        flex-direction: column;
-        text-align: center;
-        padding-top: 80px;
-    }
-
-    .hero-content {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .preview {
-        width: 260px;
-        height: 310px;
-    }
-
-    .features {
-        grid-template-columns: 1fr;
-    }
-
-    nav {
-        gap: 13px;
-    }
-
-    nav a {
-        font-size: 12px;
-    }
-}
-
-@media(max-width: 450px) {
-    header {
-        padding: 0 5%;
-    }
-
-    .logo {
-        font-size: 18px;
-    }
-
-    nav {
-        gap: 10px;
-    }
-
-    nav a {
-        font-size: 11px;
-    }
-
-    h1 {
-        letter-spacing: -3px;
-    }
-}
-</style>
+            .download-btn {
+                padding: 16px 30px;
+                font-size: 15px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<header>
-    <div class="logo">FUCK<span>_YOU</span></div>
+    <!-- HEADER -->
+    <header>
+        <div class="logo">FUCK<span>_TUBE</span></div>
+        <div class="header-version">VERSION 1.0.0</div>
+    </header>
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#features">Features</a>
-        <a href="#download">Download</a>
-    </nav>
-</header>
 
-<main>
+    <!-- MAIN SECTION -->
+    <section class="hero">
 
-<div class="hero" id="home">
+        <div class="app-icon">▶</div>
 
-    <div class="hero-content">
+        <h1>WELCOME TO <span>FUCK_TUBE</span></h1>
 
-        <div class="tag">✦ YOUR VIDEO EXPERIENCE, REIMAGINED</div>
-
-        <h1>
-            WATCH MORE.<br>
-            <span>INTERRUPT LESS.</span>
-        </h1>
-
-        <p>
-            Your videos. Your experience. Your control.
-            Discover a different way to enjoy video streaming
-            with fewer interruptions and convenient downloads.
+        <p class="description">
+            Experience entertainment in a different way.
+            Get FUCK_TUBE for Android and explore the application.
         </p>
 
-        <div class="buttons">
-            <a class="btn primary"
-               href="https://github.com/USERNAME/REPOSITORY/releases/latest/download/FUCK_YOU.apk">
-               ↓ Download APK
-            </a>
+        <!-- DIRECT APK DOWNLOAD -->
+        <a class="download-btn"
+           href="https://github.com/Abir12k4/FREETUBE/releases/download/V1.0.0/FUCK_YOU.apk">
 
-            <a class="btn secondary" href="#features">
-                Explore Features →
-            </a>
-        </div>
+            <span>↓</span>
+            DOWNLOAD APK
 
-    </div>
-
-    <div class="preview">
-        <div class="infinity">∞</div>
-        <small>FUCK_YOU</small>
-    </div>
-
-</div>
-
-<section id="features">
-
-    <div class="section-title">
-        <h2>Built for your freedom.</h2>
-        <p>Everything you need for a better video experience.</p>
-    </div>
-
-    <div class="features">
-
-        <div class="feature">
-            <div class="icon">🚫</div>
-            <h3>Fewer Interruptions</h3>
-            <p>Enjoy a video experience designed to reduce advertising interruptions.</p>
-        </div>
-
-        <div class="feature">
-            <div class="icon">⬇️</div>
-            <h3>Video Downloads</h3>
-            <p>Download supported videos for convenient offline viewing.</p>
-        </div>
-
-        <div class="feature">
-            <div class="icon">▶️</div>
-            <h3>Video Streaming</h3>
-            <p>Discover and enjoy video content in one convenient Android app.</p>
-        </div>
-
-    </div>
-
-</section>
-
-<section class="download-section" id="download">
-
-    <div class="download-box">
-
-        <h2>Ready to experience it?</h2>
-
-        <p>
-            Get FUCK_YOU for Android.
-            Download the latest APK release and install it on your device.
-        </p>
-
-        <a class="btn primary"
-           href="https://github.com/USERNAME/REPOSITORY/releases/latest/download/FUCK_YOU.apk">
-           ↓ DOWNLOAD FUCK_YOU
         </a>
 
-        <div class="version">
-            ANDROID APK · LATEST RELEASE · FREE
+        <p class="download-note">
+            Android APK • Version 1.0.0 • Free Download
+        </p>
+
+        <!-- APP DETAILS -->
+        <div class="details">
+
+            <div class="detail">
+                <strong>1.0.0</strong>
+                <p>Latest Version</p>
+            </div>
+
+            <div class="detail">
+                <strong>Android</strong>
+                <p>Platform</p>
+            </div>
+
+            <div class="detail">
+                <strong>APK</strong>
+                <p>File Format</p>
+            </div>
+
         </div>
 
-    </div>
+    </section>
 
-</section>
 
-</main>
+    <!-- FEATURES -->
+    <section class="features">
 
-<footer>
-    <strong>FUCK_YOU</strong><br>
-    Built for a different video experience.<br>
-    © 2026 FUCK_YOU. All rights reserved.<br>
-    <small>Independent third-party application. Not affiliated with YouTube or Google.</small>
-</footer>
+        <h2>WHY FUCK_TUBE?</h2>
+
+        <div class="feature-grid">
+
+            <div class="feature">
+                <div class="symbol">✦</div>
+                <h3>Simple Interface</h3>
+                <p>Enjoy a clean and straightforward application interface.</p>
+            </div>
+
+            <div class="feature">
+                <div class="symbol">◈</div>
+                <h3>Android Support</h3>
+                <p>Install the APK on your compatible Android device.</p>
+            </div>
+
+            <div class="feature">
+                <div class="symbol">↓</div>
+                <h3>Free Download</h3>
+                <p>Get the application directly from GitHub Releases.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- INSTALLATION -->
+    <section class="install">
+
+        <h2>HOW TO INSTALL?</h2>
+
+        <p>
+            1. Click the DOWNLOAD APK button.<br>
+            2. Wait for the APK to download.<br>
+            3. Open the downloaded APK.<br>
+            4. Follow Android's installation instructions.
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        © 2026 <span>FUCK_TUBE</span>. All Rights Reserved.
+    </footer>
 
 </body>
 </html>
+```s
